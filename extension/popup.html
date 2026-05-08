@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LeetLog</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header>
+        <h1>LeetLog</h1>
+        <p>Connect the extension to your Notion bridge API.</p>
+      </header>
+
+      <form id="settings-form">
+        <label for="api-url">Backend URL</label>
+        <input id="api-url" name="apiUrl" type="url" placeholder="http://localhost:3000" required>
+        <button type="submit">Save</button>
+      </form>
+
+      <p id="message" class="message"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
