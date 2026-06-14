@@ -6,7 +6,8 @@
   "main": "src/server.js",
   "scripts": {
     "dev": "node --watch src/server.js",
-    "start": "node src/server.js"
+    "start": "node src/server.js",
+    "setup-db": "node src/setup-db.js"
   },
   "dependencies": {
     "@notionhq/client": "^2.2.15",
